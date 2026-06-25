@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Wedding Invitation</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#000;
+    overflow:hidden;
+}
+
+.container{
+    position:relative;
+}
+
+img{
+    width:100vw;
+    height:100vh;
+    object-fit:cover;
+}
+
+.open-btn{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    padding:15px 40px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    background:#d4af7a;
+    color:#000;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <img src="ps1.jpeg" alt="Couple">
+
+    <button class="open-btn" onclick="openInvitation()">
+        Open Invitation
+    </button>
+	<script>
+function openInvitation() {
+    window.location.href = "invitation.html";
+}
+</script>
+</div>
+
+<audio id="welcomeMusic">
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+
+
+</body>
+</html>
